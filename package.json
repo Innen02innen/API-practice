@@ -1,10 +1,12 @@
 {
   "name": "api-practice",
   "version": "1.0.0",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "test": "set NODE_OPTIONS=--experimental-vm-modules && npx jest",
+  "test:bookstore": "set NODE_OPTIONS=--experimental-vm-modules && npx jest tests/bookstore/bookstore.test.js"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
